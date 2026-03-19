@@ -1,0 +1,21 @@
+{
+  "Global": {
+    "province": "Provincia",
+    "provincePlaceholder": "Ej. Buenos Aires",
+    "city": "Ciudad",
+    "cityPlaceholder": "Ej. CABA"
+  },
+  "HomePage": {
+    "metaTitle": "Cuidadores de Mascotas en Argentina | SomosBigo",
+    "metaDescription": "Encuentra los mejores cuidadores de mascotas en Argentina en SomosBigo. Reserva servicios de alojamiento o paseos para tu mascota en línea.",
+    "title": "Busca al cuidador ideal para tu mascota"
+  },
+  "User": {
+    "lastName": "Apellido",
+    "personalDocument": "DNI"
+  },
+  "Keeper": {
+    "cta": "Quiero ser cuidador",
+    "accountNumberLabel": "CBU/CVU"
+  }
+}

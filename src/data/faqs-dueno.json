@@ -1,0 +1,50 @@
+{
+  "mi-cuenta": [
+    {
+      "question": "Protección y Asistencia",
+      "answer": "Al utilizar la plataforma, tu mascota cuenta con nuestro respaldo en todo momento. Si surge algún inconveniente o emergencia durante el servicio, podremos asistirle de inmediato. Las reservas fuera de la plataforma no están cubiertas por nuestra red de apoyo."
+    },
+    {
+      "question": "Reseñas y Evaluaciones",
+      "answer": "Al contratar dentro de la plataforma, podés leer reseñas de otros dueños y dejar tu propia evaluación del servicio recibido. Esto ayuda a mantener un alto nivel de calidad y confianza en la comunidad de SomosBigo."
+    },
+    {
+      "question": "Transparencia en los Pagos",
+      "answer": "Realizando la contratación a través de Somos Bigo, garantizás que los pagos se procesan de manera segura y transparente. Además, podés revisar y controlar todas tus reservas y transacciones desde tu perfil."
+    }
+  ],
+  "servicios": [
+    {
+      "question": "Alojamiento",
+      "answer": "Con el servicio de Alojamiento, tu perro o gato será recibido en el hogar de un cuidador de confianza, donde estará cuidado durante al menos 24 horas, tanto de día como de noche. Este servicio es ideal si estás planeando un viaje y tu mascota se adapta fácilmente a nuevos espacios."
+    },
+    {
+      "question": "Guardería de Día",
+      "answer": "En este servicio, tu mascota será cuidada en el hogar de un cuidador por un máximo de 10 horas diarias. Es ideal para mascotas que pasan muchas horas solas y necesitan compañía durante el día."
+    },
+    {
+      "question": "Cuidados a domicilio",
+      "answer": "En este servicio, un cuidador de confianza visitará a tu mascota en tu hogar, le dará de comer según tus indicaciones y se asegurará de que tenga agua fresca y suficiente comida. Es ideal para mascotas que prefieren quedarse en su entorno familiar."
+    }
+  ],
+  "reserva": [
+    {
+      "question": "¿Puedo conocer al cuidador antes de confirmar la reserva?",
+      "answer": "Sí, podés coordinar una entrevista online o presencial para conocer al cuidador, despejar tus dudas y ver si es una buena opción para tu mascota."
+    },
+    {
+      "question": "Pautas Básicas para Dueños/Dueñas de Mascotas",
+      "answer": "Al contratar a través de Somos Bigo, te asegurás de que el cuidador ha sido verificado y cumple con los estándares de calidad. Esto te brinda tranquilidad al saber que tu mascota está en manos responsables."
+    }
+  ],
+  "pagos": [
+    {
+      "question": "Transparencia en los Pagos",
+      "answer": "Al contratar a través de Somos Bigo, garantizás que los pagos se procesan de manera segura y podés gestionar todas tus transacciones desde tu cuenta."
+    },
+    {
+      "question": "Términos y condiciones",
+      "answer": "Si surge algún inconveniente con el servicio o decidís cancelar una reserva, podés solicitar un reembolso conforme a nuestras políticas. Dependiendo del tiempo de antelación con que se realice la cancelación, el reembolso será total o parcial. Las cancelaciones de último momento pueden estar sujetas a cargos. Revisá nuestros términos y condiciones para más información. Si gestionás un servicio fuera de SomosBigo, no podremos brindarte soporte."
+    }
+  ]
+}

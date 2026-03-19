@@ -1,0 +1,15 @@
+{
+  "conventionalCommits.scopes": [
+    "mis-mascotas",
+    "chat",
+    "mis-servicios",
+    "search",
+    "global",
+    "verify-phone",
+    "auth",
+    "home",
+    "profile",
+    "order",
+    "notifications"
+  ]
+}

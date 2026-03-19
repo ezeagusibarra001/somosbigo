@@ -1,0 +1,122 @@
+.blocks-renderer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Reduce el espacio entre bloques */
+  color: #111928;
+  font-family: "Poppins-Regular", sans-serif; /* Fuente predeterminada */
+}
+
+.blocks-renderer h1 {
+  font-size: 32px; /* Tamaño principal, ideal para títulos destacados */
+  font-weight: 700; /* Negrita para destacar el nivel más alto */
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-Bold", sans-serif;
+}
+
+.blocks-renderer h2 {
+  font-size: 28px; /* Segundo nivel de importancia */
+  font-weight: 600; /* Moderadamente negrita */
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-SemiBold", sans-serif;
+}
+
+.blocks-renderer h3 {
+  font-size: 24px; /* Nivel terciario */
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-Medium", sans-serif;
+}
+
+.blocks-renderer h4 {
+  font-size: 20px; /* Subtítulo o sección secundaria */
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-Medium", sans-serif;
+}
+
+.blocks-renderer h5 {
+  font-size: 18px; /* Texto ligeramente destacado */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-Regular", sans-serif;
+}
+
+.blocks-renderer h6 {
+  font-size: 16px; /* El más pequeño, para detalles */
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  font-family: "Poppins-Regular", sans-serif;
+}
+
+.blocks-renderer p {
+  font-size: 14px; /* Texto de párrafo más pequeño */
+  line-height: 1.5; /* Espaciado de línea ligeramente más compacto */
+  font-weight: 300;
+  margin: 0;
+  font-family: "Poppins-Light", sans-serif;
+}
+
+.blocks-renderer ul {
+  padding-left: 18px; /* Reduce la sangría de listas */
+  list-style: disc;
+  margin: 0;
+  font-family: "Poppins-Regular", sans-serif;
+}
+
+.blocks-renderer li {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.5;
+  font-family: "Poppins-Light", sans-serif;
+}
+
+.blocks-renderer a {
+  color: #005fa3; /* Color ajustado para mayor contraste */
+  text-decoration: underline;
+  font-weight: 400;
+  font-family: "Poppins-Medium", sans-serif;
+}
+
+.blocks-renderer a:hover {
+  color: #003f7a; /* Color más oscuro al pasar el cursor */
+}
+
+.blocks-renderer em {
+  font-style: italic;
+  font-weight: 300;
+  font-family: "Poppins-Light", sans-serif;
+}
+
+.blocks-renderer strong {
+  font-weight: 600; /* Peso moderado para negritas */
+  font-family: "Poppins-SemiBold", sans-serif;
+}
+
+.blocks-renderer figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px; /* Espaciado más compacto */
+  font-family: "Poppins-Regular", sans-serif;
+}
+
+.blocks-renderer img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.blocks-renderer figcaption {
+  font-size: 12px; /* Tamaño reducido para leyendas */
+  color: #6b7280;
+  text-align: center;
+  font-style: italic;
+  font-family: "Poppins-Light", sans-serif;
+}

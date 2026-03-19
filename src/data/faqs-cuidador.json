@@ -1,0 +1,70 @@
+{
+  "mi-cuenta": [
+    {
+      "question": "¿Cómo me registro?",
+      "answer": "Ingresá en https://www.somosbigo.com/auth/login y completá tus datos. Luego, verificaremos tu perfil antes de activarlo."
+    },
+    {
+      "question": "¿Qué significa que verifiquen mi perfil?",
+      "answer": "Para garantizar la seguridad de cuidadores y dueñ@s de mascotas, tu perfil estará visible cuando esté 100% completo. Solicitamos información para validar tu identidad y asegurar el bienestar de las mascotas."
+    },
+    {
+      "question": "¿Cómo actualizo mi disponibilidad?",
+      "answer": "Podés modificar tu disponibilidad directamente desde tu perfil. Actualizá la información regularmente para evitar inconvenientes con las solicitudes de cuidado."
+    },
+    {
+      "question": "¿Qué debo hacer si no puedo acceder a mi cuenta?",
+      "answer": "Si tenés problemas para ingresar, podés contactarnos a través de hola@somosbigo.com"
+    }
+  ],
+  "servicios": [
+    {
+      "question": "¿Qué tipos de servicios puedo ofrecer?",
+      "answer": "Puedes ofrecer:\n\n- **Alojamiento:** Cuidás al animal en tu hogar durante el día y la noche.\n- **Visitas en casa:** Vas al hogar del animal para darle atención y cuidado.\n- **Guardería de Día:** Cuidás al animal en tu hogar durante el día.\n- **Paseos:** Te encargás de llevar al animal a caminar, siguiendo las indicaciones del dueño sobre la duración y frecuencia de los paseos."
+    },
+    {
+      "question": "¿Puedo alojar a más de una mascota al mismo tiempo?",
+      "answer": "Sí, pero es importante asegurarte de que puedes manejar la cantidad de mascotas que aceptes. Somos Bigo sugiere un límite de hasta 3 mascotas por alojamiento."
+    },
+    {
+      "question": "¿Qué tengo que saber sobre una mascota antes de cuidarla?",
+      "answer": "Es importante conocer la rutina de paseos, alimentación, necesidades médicas y cualquier comportamiento especial de la mascota."
+    },
+    {
+      "question": "¿Qué debo hacer si tengo un accidente/emergencia con la mascota?",
+      "answer": "Comunícate con el dueño de la mascota para obtener el contacto de su veterinario de confianza. En caso de que no esté disponible, llevá a la mascota a la guardia veterinaria más cercana. Si surgieran gastos adicionales, aseguráte de conservar un recibo para luego acordar el reembolso con el dueño."
+    },
+    {
+      "question": "¿Qué pasa si la mascota rompe algo en mi casa?",
+      "answer": "Redactá un breve informe y, de ser posible, incluí fotos del incidente. Enviá toda la información a hola@somosbigo.com y notificá al dueño de la mascota."
+    }
+  ],
+  "reserva": [
+    {
+      "question": "¿Cómo gestionar mis reservas?",
+      "answer": "Gestioná todas tus reservas exclusivamente a través de la plataforma, en la sección \"Mis servicios\". Asegurate de que el estado de cada reserva esté confirmado en tu perfil antes de aceptar cualquier servicio. Si gestionás un servicio fuera de Somos Bigo, no podremos brindarte soporte, y podrías quedar desafectado de la plataforma."
+    },
+    {
+      "question": "¿Qué sucede si no puedo aceptar una solicitud de cuidado?",
+      "answer": "Podés rechazar la orden desde tu perfil lo antes posible. Es importante que mantengas tu disponibilidad actualizada. Rechazar órdenes no afecta tu reputación dentro de la plataforma."
+    },
+    {
+      "question": "¿Cómo sé cuándo me llega una orden una vez registrado?",
+      "answer": "Recibirás una notificación por correo electrónico y vía WhatsApp cuando te llegue una orden."
+    }
+  ],
+  "pagos": [
+    {
+      "question": "¿Cómo se calculan las tarifas?",
+      "answer": "La plataforma sugiere tarifas básicas, pero podés ajustarlas según tu experiencia, la demanda en tu zona y los servicios adicionales que ofrezcas."
+    },
+    {
+      "question": "¿Cómo y cuándo cobro por mis servicios?",
+      "answer": "El monto correspondiente se acreditará en la cuenta bancaria o billetera virtual que hayas registrado en la plataforma, una vez finalizado el servicio."
+    },
+    {
+      "question": "¿Qué comisión retiene la plataforma?",
+      "answer": "Para seguir brindándote soporte y herramientas, aplicamos una comisión del 12.5 % sobre cada reserva. Se deduce automáticamente antes de que recibas tu pago, y siempre tenés acceso a toda la información sobre tus ingresos."
+    }
+  ]
+}

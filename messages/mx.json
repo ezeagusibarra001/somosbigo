@@ -1,0 +1,21 @@
+{
+  "Global": {
+    "province": "Estado",
+    "city": "Municipio",
+    "provincePlaceholder": "Ej. Ciudad de México",
+    "cityPlaceholder": "Ej. Cuauhtémoc"
+  },
+  "HomePage": {
+    "metaTitle": "Cuidadores de Mascotas en México | SomosBigo",
+    "metaDescription": "Encuentra los mejores cuidadores de mascotas en México en SomosBigo. Reserva servicios de alojamiento o paseos para tu mascota en línea.",
+    "title": "Busca al cuidador ideal para tu mascota"
+  },
+  "User": {
+    "lastName": "Apellidos",
+    "personalDocument": "CURP"
+  },
+  "Keeper": {
+    "cta": "Hazte cuidador",
+    "accountNumberLabel": "CLABE"
+  }
+}

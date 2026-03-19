@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="597" viewBox="0 0 1440 597" fill="none">
+    <g filter="url(#filter0_dd_2945_44281)">
+        <ellipse cx="707" cy="1042.5" rx="1013" ry="1012.5" fill="url(#paint0_radial_2945_44281)" />
+    </g>
+    <defs>
+        <filter id="filter0_dd_2945_44281" x="-328" y="0" width="2102" height="2101"
+            filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+            <feColorMatrix in="SourceAlpha" type="matrix"
+                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+            <feOffset dy="4" />
+            <feGaussianBlur stdDeviation="2" />
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0" />
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2945_44281" />
+            <feColorMatrix in="SourceAlpha" type="matrix"
+                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+            <feMorphology radius="6" operator="dilate" in="SourceAlpha"
+                result="effect2_dropShadow_2945_44281" />
+            <feOffset dx="16" dy="8" />
+            <feGaussianBlur stdDeviation="16" />
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0" />
+            <feBlend mode="normal" in2="effect1_dropShadow_2945_44281"
+                result="effect2_dropShadow_2945_44281" />
+            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_2945_44281"
+                result="shape" />
+        </filter>
+        <radialGradient id="paint0_radial_2945_44281" cx="0" cy="0" r="1"
+            gradientUnits="userSpaceOnUse"
+            gradientTransform="translate(707 1042.5) rotate(90) scale(1012.5 1013)">
+            <stop stop-color="#725174" />
+            <stop stop-color="#B278B6" />
+            <stop offset="1" stop-color="#E4CEE5" />
+        </radialGradient>
+    </defs>
+</svg>

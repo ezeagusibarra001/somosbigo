@@ -1,0 +1,30 @@
+.arrowspan {
+  display: block;
+  width: 15px;
+  height: 15px;
+  border-bottom: 3px solid white;
+  border-right: 3px solid white;
+  transform: rotate(45deg);
+  animation: animate 2s infinite;
+  scroll-behavior: smooth;
+}
+
+.arrowspan:nth-child(2) {
+  animation-delay: -0.1s;
+}
+
+@keyframes animate {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translate(-10px, -10px);
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translate(10px, 10px);
+  }
+}

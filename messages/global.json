@@ -1,0 +1,19 @@
+{
+  "Global": {
+    "province": "Provincia",
+    "provincePlaceholder": "Ej. Buenos Aires",
+    "city": "Ciudad",
+    "cityPlaceholder": "Ej. CABA"
+  },
+  "User": {
+    "lastName": "Apellido",
+    "personalDocument": "DNI"
+  },
+  "SelectCountry": {
+    "title": "Bienvenido",
+    "selectCountry": "Selecciona tu país"
+  },
+  "Keeper": {
+    "cta": "Quiero ser cuidador"
+  }
+}

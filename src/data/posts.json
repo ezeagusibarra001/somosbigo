@@ -1,0 +1,49 @@
+{
+  "posts": [
+    {
+      "id": 3,
+      "title": "Conocé la plataforma creada en La Plata para conectar cuidadores y dueños de mascotas",
+      "href": "https://noticiasambientales.com/innovacion/conoce-la-plataforma-creada-en-la-plata-para-conectar-cuidadores-y-duenos-de-mascotas/?fbclid=PAAabagD--LcQQdx3XGtfKXlApTkTpImTAFFeBJhL9Xxe1qWbqQ2Pm1iYbd8Q_aem_AUz75RkY2O8QBClWyI6nROJp7PBC4cUa6Ljbr1glaflUMMkPOhhexMtvCi-hTg2XTuY",
+      "description": "Un grupo de emprendedores creó SomosBigo una plataforma que conecta a cuidadores con dueños de mascotas, garantizando tranquilidad y bienestar para ambas partes.",
+      "date": "28 Mar, 2024",
+      "datetime": "2024-03-28",
+      "location": "La Plata",
+      "author": {
+        "name": "Noticias Ambientales",
+        "role": "",
+        "href": "",
+        "imageUrl": "https://noticiasambientales.com/wp-content/uploads/2022/06/cropped-favicon-192x192.png"
+      }
+    },
+    {
+      "id": 2,
+      "title": "SomosBigo: la plataforma creada en La Plata que facilita la conexión entre cuidadores y dueños de mascotas",
+      "href": "https://www.0221.com.ar/la-plata/somosbigo-la-plataforma-creada-la-plata-que-facilita-la-conexion-cuidadores-y-duenos-mascotas-n89505#:~:text=SomosBigo%20%22permite%20a%20los%20usuarios,entre%20otros%20servicios%22,%20detall%C3%B3.&text=%F0%9F%91%89%F0%9F%8F%BCTe%20compartimos%20estos,sea%20100%25%20segura%20y%20divertida.",
+      "description": "La plataforma permite los usuarios encontrar cuidadores y paseadores de mascotas cercanos, además de verificar sus antecedentes y experiencias.",
+      "date": "23 Mar, 2024",
+      "datetime": "2024-03-23",
+      "location": "La Plata",
+      "author": {
+        "name": "0221",
+        "role": "",
+        "href": "",
+        "imageUrl": "https://www.0221.com.ar/css-custom/357/images/main-logo.svg"
+      }
+    },
+    {
+      "id": 1,
+      "title": "Somos Bigo: El 'modelo Airbnb' para contratar cuidadores de mascotas",
+      "href": "https://www.youtube.com/watch?v=RdDUVHNn4BA",
+      "description": "Martín Fernández, de Somos Bigo, visitó los estudios de RADIO REALPOLITIK FM (www.realpolitik.fm) para dialogar sobre la plataforma que conecta cuidadores de mascotas con dueños de mascotas.",
+      "date": "20 Feb, 2024",
+      "datetime": "2024-02-20",
+      "location": "La Plata",
+      "author": {
+        "name": "RADIO Realpolitik",
+        "role": "",
+        "href": "",
+        "imageUrl": "https://yt3.googleusercontent.com/8Bb7XA0inTcuhQMqEFp39aVYhB_TV5AatvSm8WZirH3G8xi32Y1rrNd713egD5musIJ_7nmSBA=s176-c-k-c0x00ffffff-no-rj"
+      }
+    }
+  ]
+}
